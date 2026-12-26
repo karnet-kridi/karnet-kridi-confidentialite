@@ -3,65 +3,89 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Politique de confidentialité de Karnet Kridi</title>
-<style>body{font-family:system-ui,-apple-system,Roboto,sans-serif;margin:0;background:#f6f7fb;color:#1c2333;line-height:1.6}
-header{background:#14213d;color:#fff;padding:20px 18px}
-header h1{margin:0;font-size:1.35rem}
-header p{margin:6px 0 0;color:#e9c46a;font-size:.95rem}
-nav{margin-top:12px}
-nav a,nav span{display:inline-block;padding:6px 14px;border-radius:999px;margin-right:6px;font-size:.95rem;text-decoration:none}
-nav a{color:#fff;border:1px solid #e9c46a}
-nav span{background:#e9c46a;color:#14213d;font-weight:600}
-main{max-width:760px;margin:0 auto;padding:12px 18px 40px}
-h2{font-size:1.05rem;margin:26px 0 6px;color:#14213d}
-.note{background:#fff;border-left:4px solid #e9c46a;padding:10px 14px;border-radius:6px}
-footer{text-align:center;color:#667;font-size:.85rem;padding:20px}</style>
+<meta name="theme-color" content="#ffffff">
+<title>Politique de confidentialité · Karnet Kridi</title>
+<link rel="icon" href="icon.png" type="image/png">
+<style>:root{--bg:#ffffff;--fg:#09090b;--muted:#71717a;--muted-bg:#f4f4f5;--border:#e4e4e7;--navy:#14213d;--gold:#e9c46a;--radius:10px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.65;font-size:16px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(8px);-webkit-backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid var(--border)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:600;font-size:15px;letter-spacing:-.01em;white-space:nowrap}
+.brand img{width:32px;height:32px;border-radius:8px;display:block}
+.lang{display:inline-flex;padding:3px;background:var(--muted-bg);border:1px solid var(--border);border-radius:8px}
+.lang a{padding:5px 12px;border-radius:6px;font-size:13px;font-weight:500;color:var(--muted);text-decoration:none;line-height:1.4}
+.lang a[aria-current="page"]{background:#fff;color:var(--fg);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--border)}
+.hero{padding-top:36px;padding-bottom:28px;border-bottom:1px solid var(--border)}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:3px 10px;border:1px solid var(--border);border-radius:999px;font-size:12px;font-weight:500;color:var(--fg);background:#fff}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px rgba(233,196,106,.25)}
+h1{margin:14px 0 10px;font-size:30px;line-height:1.2;letter-spacing:-.025em;font-weight:700;color:var(--navy)}
+.lead{margin:0;color:var(--muted);font-size:17px;max-width:60ch}
+.meta{margin:16px 0 0;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.meta::before{content:"";width:16px;height:1px;background:var(--border)}
+main{padding-top:8px;padding-bottom:40px}
+.alert{margin:24px 0 8px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius);font-size:14px;color:var(--muted);background:#fafafa}
+h2{margin:30px 0 6px;font-size:17px;line-height:1.35;letter-spacing:-.01em;font-weight:600;color:var(--fg)}
+h2 .num{display:inline-block;min-width:26px;color:var(--muted);font-weight:500}
+main p{margin:0}
+footer{border-top:1px solid var(--border);padding:22px 0 34px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (min-width:640px){h1{font-size:36px}.hero{padding-top:52px}}</style>
 </head>
 <body>
-<header>
-<h1>Politique de confidentialité de Karnet Kridi</h1>
-<p>Dernière mise à jour : 26 décembre 2026</p>
-<nav><span>Français</span><a href="wolof.html" hreflang="wo">Wolof</a></nav>
+<header class="topbar">
+<div class="wrap bar">
+<a class="brand" href="index.html"><img src="icon.png" alt="" width="32" height="32"><span>Karnet Kridi</span></a>
+<nav class="lang" aria-label="Langue / Làkk"><a href="index.html" aria-current="page" hreflang="fr">Français</a><a href="wolof.html" hreflang="wo">Wolof</a></nav>
+</div>
 </header>
-<main>
-<p class="note">Cette politique est aussi disponible en wolof. En cas de différence, le texte français fait foi.</p>
-<h2>1. Qui édite l&#x27;application</h2>
+<section class="wrap hero">
+<span class="badge">Confidentialité</span>
+<h1>Politique de confidentialité</h1>
+<p class="lead">Karnet Kridi fonctionne sans compte et sans serveur : votre carnet reste sur votre téléphone.</p>
+<p class="meta">Mise à jour le 26 décembre 2026</p>
+</section>
+<main class="wrap">
+<p class="alert">Cette politique existe aussi en wolof. En cas de différence, le texte français fait foi.</p>
+<h2><span class="num">1.</span>Qui édite l&#x27;application</h2>
 <p>Karnet Kridi est éditée à Fès (Maroc). Pour toute question : kridi.app@gmail.com.</p>
-<h2>2. En bref</h2>
+<h2><span class="num">2.</span>En bref</h2>
 <p>Karnet Kridi fonctionne sans compte et sans serveur. Votre carnet reste sur votre téléphone. L&#x27;éditeur ne reçoit pas les données de votre carnet ni celles de vos clients, et ne les vend jamais.</p>
-<h2>3. Les données enregistrées dans l&#x27;application</h2>
+<h2><span class="num">3.</span>Les données enregistrées dans l&#x27;application</h2>
 <p>Seulement ce que vous écrivez : le nom de la boutique et votre numéro de téléphone, la langue choisie, le délai de rappel et le texte des messages, les noms de vos clients et leur numéro (facultatif), leur accord pour recevoir leur solde par WhatsApp ou SMS, les crédits et remboursements (montant, note facultative, date et heure). Votre code PIN n&#x27;est jamais enregistré tel quel : seule une empreinte chiffrée est gardée. L&#x27;application ne collecte ni votre position, ni vos contacts, ni vos photos ou fichiers, et n&#x27;envoie aucune statistique d&#x27;utilisation.</p>
-<h2>4. Où sont conservées les données</h2>
+<h2><span class="num">4.</span>Où sont conservées les données</h2>
 <p>Dans une base de données sur votre téléphone. Si la sauvegarde Android est activée, Google peut inclure les données de l&#x27;application dans la sauvegarde de votre compte Google, selon vos réglages Google.</p>
-<h2>5. Carte SIM et région du téléphone</h2>
+<h2><span class="num">5.</span>Carte SIM et région du téléphone</h2>
 <p>Pour choisir la monnaie (DH ou FCFA), l&#x27;écriture des numéros et la langue, l&#x27;application lit sur le téléphone le code pays des cartes SIM et le réglage de région. Ces informations restent sur le téléphone et ne sont envoyées à personne.</p>
-<h2>6. Messages WhatsApp et SMS</h2>
+<h2><span class="num">6.</span>Messages WhatsApp et SMS</h2>
 <p>Les boutons WhatsApp et SMS n&#x27;apparaissent que si le client a donné son accord. Ils ouvrent un message déjà écrit : rien ne part tant que vous n&#x27;appuyez pas vous-même sur Envoyer.</p>
-<h2>7. Rappels</h2>
+<h2><span class="num">7.</span>Rappels</h2>
 <p>Si vous cochez « Me prévenir pour ce client », le téléphone affiche une notification le jour où ce client arrive au délai de rappel. Cette notification est préparée sur le téléphone, sans serveur.</p>
-<h2>8. Sauvegarde du carnet</h2>
+<h2><span class="num">8.</span>Sauvegarde du carnet</h2>
 <p>La sauvegarde crée un fichier de tout votre carnet, protégé par un mot de passe que vous choisissez (chiffrement AES-256). Sans ce mot de passe, personne ne peut l&#x27;ouvrir, pas même l&#x27;éditeur. Votre code PIN est demandé avant d&#x27;exporter ou d&#x27;importer. Vous choisissez où envoyer le fichier et vous en êtes responsable ensuite. Importer une sauvegarde remplace le carnet du téléphone.</p>
-<h2>9. Karnet Kridi Pro et code PIN oublié</h2>
+<h2><span class="num">9.</span>Karnet Kridi Pro et code PIN oublié</h2>
 <p>Pour recevoir un code Pro, un code de transfert ou un code de déblocage, vous envoyez vous-même à l&#x27;éditeur, par WhatsApp ou par mail, l&#x27;identifiant du téléphone affiché dans l&#x27;app, et si vous le voulez le nom de la boutique et votre numéro. L&#x27;éditeur s&#x27;en sert seulement pour créer votre code et répondre à votre demande. Il ne reçoit jamais le contenu de votre carnet.</p>
-<h2>10. Publicité (version gratuite sur Google Play)</h2>
+<h2><span class="num">10.</span>Publicité (version gratuite sur Google Play)</h2>
 <p>La version gratuite publiée sur Google Play peut afficher une bannière Google AdMob en bas de l&#x27;écran. AdMob collecte des données sur l&#x27;appareil et les publicités vues (par exemple adresse IP, identifiant publicitaire, clics). Aucun contenu du carnet n&#x27;est envoyé à Google. Là où la loi l&#x27;exige (Union européenne, Royaume-Uni…), votre accord est demandé et vous pouvez le changer dans les réglages de l&#x27;application. Karnet Kridi Pro n&#x27;affiche pas de publicité.</p>
-<h2>11. Partage avec des tiers</h2>
+<h2><span class="num">11.</span>Partage avec des tiers</h2>
 <p>L&#x27;éditeur ne partage, ne vend et ne transfère aucune donnée de votre carnet. Seul Google AdMob reçoit les données décrites au point 10, dans la version gratuite.</p>
-<h2>12. Autorisations demandées au téléphone</h2>
+<h2><span class="num">12.</span>Autorisations demandées au téléphone</h2>
 <p>Accès à internet (publicité de la version gratuite, ouverture de WhatsApp) et notifications (rappels). L&#x27;application ne demande ni les contacts, ni les photos et fichiers, ni la position, ni la caméra, ni le micro. Les captures d&#x27;écran sont bloquées dans l&#x27;application pour protéger les dettes de vos clients.</p>
-<h2>13. Durée de conservation et suppression</h2>
+<h2><span class="num">13.</span>Durée de conservation et suppression</h2>
 <p>Les données restent sur votre téléphone jusqu&#x27;à ce que vous les supprimiez ou que vous désinstalliez l&#x27;application. Les sauvegardes que vous avez envoyées et la sauvegarde de votre compte Google se gèrent à part.</p>
-<h2>14. Sécurité</h2>
+<h2><span class="num">14.</span>Sécurité</h2>
 <p>Code PIN à l&#x27;ouverture (empreinte chiffrée, essais limités, chiffres mélangés à chaque affichage), captures d&#x27;écran bloquées, sauvegardes chiffrées par mot de passe. La base de données du téléphone n&#x27;est pas chiffrée par l&#x27;application : gardez un verrouillage d&#x27;écran et faites des sauvegardes régulières.</p>
-<h2>15. Vos clients et la loi</h2>
+<h2><span class="num">15.</span>Vos clients et la loi</h2>
 <p>Pour les informations de vos clients, c&#x27;est vous, le boutiquier, qui êtes responsable. Au Maroc, la loi 09-08 s&#x27;applique (CNDP, www.cndp.ma). Au Sénégal, la loi n° 2008-12 s&#x27;applique (CDP, www.cdp.sn).</p>
-<h2>16. Vos droits</h2>
+<h2><span class="num">16.</span>Vos droits</h2>
 <p>L&#x27;éditeur ne détient pas les données de votre carnet : un client qui veut voir ou corriger ses informations s&#x27;adresse au boutiquier qui tient son carnet. Pour les demandes envoyées à l&#x27;éditeur (point 9), écrivez à kridi.app@gmail.com. Vous pouvez aussi saisir la CNDP au Maroc ou la CDP au Sénégal.</p>
-<h2>17. Enfants</h2>
+<h2><span class="num">17.</span>Enfants</h2>
 <p>L&#x27;application est destinée aux commerçants adultes.</p>
-<h2>18. Modifications</h2>
+<h2><span class="num">18.</span>Modifications</h2>
 <p>La date en haut de cette page change à chaque mise à jour. Les changements importants sont annoncés dans l&#x27;application ou sur la fiche Google Play.</p>
 </main>
-<footer>Karnet Kridi · kridi.app@gmail.com</footer>
+<footer><div class="wrap"><span>© 2026 Karnet Kridi</span><span>kridi.app@gmail.com</span></div></footer>
 </body>
 </html>

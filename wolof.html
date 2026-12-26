@@ -3,65 +3,89 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Karnet Kridi : naka lañuy aare say xibaar</title>
-<style>body{font-family:system-ui,-apple-system,Roboto,sans-serif;margin:0;background:#f6f7fb;color:#1c2333;line-height:1.6}
-header{background:#14213d;color:#fff;padding:20px 18px}
-header h1{margin:0;font-size:1.35rem}
-header p{margin:6px 0 0;color:#e9c46a;font-size:.95rem}
-nav{margin-top:12px}
-nav a,nav span{display:inline-block;padding:6px 14px;border-radius:999px;margin-right:6px;font-size:.95rem;text-decoration:none}
-nav a{color:#fff;border:1px solid #e9c46a}
-nav span{background:#e9c46a;color:#14213d;font-weight:600}
-main{max-width:760px;margin:0 auto;padding:12px 18px 40px}
-h2{font-size:1.05rem;margin:26px 0 6px;color:#14213d}
-.note{background:#fff;border-left:4px solid #e9c46a;padding:10px 14px;border-radius:6px}
-footer{text-align:center;color:#667;font-size:.85rem;padding:20px}</style>
+<meta name="theme-color" content="#ffffff">
+<title>Naka lañuy aare say xibaar · Karnet Kridi</title>
+<link rel="icon" href="icon.png" type="image/png">
+<style>:root{--bg:#ffffff;--fg:#09090b;--muted:#71717a;--muted-bg:#f4f4f5;--border:#e4e4e7;--navy:#14213d;--gold:#e9c46a;--radius:10px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.65;font-size:16px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(8px);-webkit-backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid var(--border)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:600;font-size:15px;letter-spacing:-.01em;white-space:nowrap}
+.brand img{width:32px;height:32px;border-radius:8px;display:block}
+.lang{display:inline-flex;padding:3px;background:var(--muted-bg);border:1px solid var(--border);border-radius:8px}
+.lang a{padding:5px 12px;border-radius:6px;font-size:13px;font-weight:500;color:var(--muted);text-decoration:none;line-height:1.4}
+.lang a[aria-current="page"]{background:#fff;color:var(--fg);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--border)}
+.hero{padding-top:36px;padding-bottom:28px;border-bottom:1px solid var(--border)}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:3px 10px;border:1px solid var(--border);border-radius:999px;font-size:12px;font-weight:500;color:var(--fg);background:#fff}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px rgba(233,196,106,.25)}
+h1{margin:14px 0 10px;font-size:30px;line-height:1.2;letter-spacing:-.025em;font-weight:700;color:var(--navy)}
+.lead{margin:0;color:var(--muted);font-size:17px;max-width:60ch}
+.meta{margin:16px 0 0;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.meta::before{content:"";width:16px;height:1px;background:var(--border)}
+main{padding-top:8px;padding-bottom:40px}
+.alert{margin:24px 0 8px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius);font-size:14px;color:var(--muted);background:#fafafa}
+h2{margin:30px 0 6px;font-size:17px;line-height:1.35;letter-spacing:-.01em;font-weight:600;color:var(--fg)}
+h2 .num{display:inline-block;min-width:26px;color:var(--muted);font-weight:500}
+main p{margin:0}
+footer{border-top:1px solid var(--border);padding:22px 0 34px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (min-width:640px){h1{font-size:36px}.hero{padding-top:52px}}</style>
 </head>
 <body>
-<header>
-<h1>Karnet Kridi : naka lañuy aare say xibaar</h1>
-<p>Soppi gu mujj: 26 Desàmbar 2026</p>
-<nav><a href="index.html" hreflang="fr">Français</a><span>Wolof</span></nav>
+<header class="topbar">
+<div class="wrap bar">
+<a class="brand" href="index.html"><img src="icon.png" alt="" width="32" height="32"><span>Karnet Kridi</span></a>
+<nav class="lang" aria-label="Langue / Làkk"><a href="index.html" hreflang="fr">Français</a><a href="wolof.html" aria-current="page" hreflang="wo">Wolof</a></nav>
+</div>
 </header>
-<main>
-<p class="note">Mbind mii mi ngi ci français itam. Su am lu wuute, mbind mu français mi mooy dëgg.</p>
-<h2>1. Kan moo def app bi</h2>
+<section class="wrap hero">
+<span class="badge">Xibaar yi</span>
+<h1>Naka lañuy aare say xibaar</h1>
+<p class="lead">Karnet Kridi soxlawul kont, amul serwëer: sa karne ci sa telefon rekk lay nekk.</p>
+<p class="meta">Soppi gu mujj: 26 Desàmbar 2026</p>
+</section>
+<main class="wrap">
+<p class="alert">Mbind mii mi ngi ci français itam. Su am lu wuute, mbind mu français mi mooy dëgg.</p>
+<h2><span class="num">1.</span>Kan moo def app bi</h2>
 <p>Karnet Kridi, ci Fes lañu ko def. Ngir laaj dara: kridi.app@gmail.com.</p>
-<h2>2. Ci lu gàtt</h2>
+<h2><span class="num">2.</span>Ci lu gàtt</h2>
 <p>Karnet Kridi soxlawul kont, amul serwëer. Sa karne ci sa telefon rekk lay nekk. Ñi def app bi jotuñu xibaaru sa karne walla xibaaru say kiliyaan, te duñu leen jaay mukk.</p>
-<h2>3. Li app bi di denc</h2>
+<h2><span class="num">3.</span>Li app bi di denc</h2>
 <p>Li nga bind rekk: turu bitig bi ak sa nimerob telefon, làkk bi nga tànn, fan yi ñuy xaar balaa ñu fàttali ak mbindum bataaxal yi, turu say kiliyaan ak seen nimero (su la neexee), ndax nangu nañu ñu yónnee leen seen bor ci WhatsApp walla SMS, bor yi ak fay yi (xaalis bi, lu ñu ci bind, bés bi ak waxtu wi). Sa kood PIN, duñu ko denc ni mu mel: lu ñu nëbb rekk lañuy denc. App bi jëlul fi nga nekk, jëlul say nimero, jëlul say nataal walla say fiise, te yónneewul benn xibaar ci ni ngay jëfandikoo app bi.</p>
-<h2>4. Fan lañuy denc xibaar yi</h2>
+<h2><span class="num">4.</span>Fan lañuy denc xibaar yi</h2>
 <p>Ci biir telefon bi. Soo ubbee kopi Android, Google mën na boole xibaari app bi ci kopib sa kontu Google, ni nga ko tànne ci sa réglage Google.</p>
-<h2>5. Kàrtu SIM ak réglage telefon bi</h2>
+<h2><span class="num">5.</span>Kàrtu SIM ak réglage telefon bi</h2>
 <p>Ngir tànn xaalis bi (DH walla FCFA), ni ñuy bind nimero yi ak làkk bi, app bi dafay jàng ci telefon bi koodu kàrtu SIM yi ak réglage bu telefon bi. Xibaar yooyu ci telefon bi lañuy des, kenn du ko jot.</p>
-<h2>6. Bataaxal WhatsApp ak SMS</h2>
+<h2><span class="num">6.</span>Bataaxal WhatsApp ak SMS</h2>
 <p>Butoŋu WhatsApp ak SMS feeñuñu su kiliyaan bi nanguwul. Dañuy ubbi bataaxal bu ñu bind ba noppi: dara du dem su dul yaw ci sa bopp nga bës Yónnee.</p>
-<h2>7. Fàttali</h2>
+<h2><span class="num">7.</span>Fàttali</h2>
 <p>Soo tànnee « Xamal ma ci kiliyaan bii », telefon bi dina la xamal bés bi kiliyaan boobu agsee ci fan yi ñu war a fàttali. Telefon bi moo koy waajal, amul serwëer.</p>
-<h2>8. Kopi karne bi</h2>
+<h2><span class="num">8.</span>Kopi karne bi</h2>
 <p>Kopi bi dafay def benn fiise bu am sa karne bépp, te mot de passe bu nga tànn moo koy aar (AES-256). Bu amul mot de passe boobu, kenn mënul a ubbi kopi bi, ba ci ñi def app bi. Dañuy laaj sa kood PIN balaa ngay génne walla duggal kopi bi. Yaa tànn fan ngay yónnee fiise bi, te yaa ko yor ginnaaw. Soo duggalee kopi, dina wecci karne bi nekk ci telefon bi.</p>
-<h2>9. Karnet Kridi Pro ak kood PIN bu ñu fàtte</h2>
+<h2><span class="num">9.</span>Karnet Kridi Pro ak kood PIN bu ñu fàtte</h2>
 <p>Ngir jot koodu Pro, koodu toxu walla koodu ubbi, yaw ci sa bopp ngay yónnee ñi def app bi, ci WhatsApp walla ci mail, identifiant bu telefon bi feeñ ci app bi, ak turu bitig bi ak sa nimero su la neexee. Ñu ngi koy jëfandikoo rekk ngir def sa kood te tontu sa laaj. Duñu jot mukk li nekk ci sa karne.</p>
-<h2>10. Pub (wersiyoŋ bu dul fay bi ci Google Play)</h2>
+<h2><span class="num">10.</span>Pub (wersiyoŋ bu dul fay bi ci Google Play)</h2>
 <p>Wersiyoŋ bu dul fay bi ci Google Play mën na wone pubu Google AdMob ci suufu xët bi. AdMob dafay jël ay xibaar ci telefon bi ak pub yi nga gis (misaal adrees IP, identifiant bu pub, li nga bës). Benn xibaar ci sa karne du dem ci Google. Fu yoon laaje ko (Ërop, Angalteer…), dañuy laaj sa ndigal te mën nga ko soppi ci réglage yu app bi. Karnet Kridi Pro wonewul pub.</p>
-<h2>11. Ñi ñuy jox xibaar yi</h2>
+<h2><span class="num">11.</span>Ñi ñuy jox xibaar yi</h2>
 <p>Ñi def app bi joxuñu kenn, jaayuñu, yónneewuñu benn xibaar ci sa karne. Google AdMob rekk mooy jot xibaar yi ñu wax ci 10, ci wersiyoŋ bu dul fay bi.</p>
-<h2>12. Li app bi di laaj ci telefon bi</h2>
+<h2><span class="num">12.</span>Li app bi di laaj ci telefon bi</h2>
 <p>Internet (pubu wersiyoŋ bu dul fay bi, ubbi WhatsApp) ak xamal yi (fàttali). App bi laajul say nimero, say nataal walla say fiise, fi nga nekk, kamera walla mikro. Foto ekraaŋ tëju na ci app bi ngir aar boru say kiliyaan.</p>
-<h2>13. Ba kañ lañuy denc, naka lañuy far</h2>
+<h2><span class="num">13.</span>Ba kañ lañuy denc, naka lañuy far</h2>
 <p>Xibaar yi dañuy des ci sa telefon ba nga far leen walla nga far app bi. Kopi yi nga yónnee ak kopib sa kontu Google, yaa leen di saytu sa bopp.</p>
-<h2>14. Kaaraange</h2>
+<h2><span class="num">14.</span>Kaaraange</h2>
 <p>Kood PIN saa su ubbikoo (duñu ko denc ni mu mel, jéem yi am nañu dayo, siifar yi dañuy soppi palaas saa su feeñee), foto ekraaŋ tëju na, kopi yi mot de passe moo leen aar. App bi nëbbul xibaar yi nekk ci telefon bi: tëjal sa telefon ak kood te defal kopi saa su nekk.</p>
-<h2>15. Say kiliyaan ak yoon</h2>
+<h2><span class="num">15.</span>Say kiliyaan ak yoon</h2>
 <p>Xibaaru say kiliyaan, yaw boroom bitig bi yaa ko yor. Ci Marok, yoonu 09-08 mooy dox (CNDP, www.cndp.ma). Ci Senegaal, yoon wi n° 2008-12 mooy dox (CDP, www.cdp.sn).</p>
-<h2>16. Sa sañ-sañ</h2>
+<h2><span class="num">16.</span>Sa sañ-sañ</h2>
 <p>Ñi def app bi yoruñu xibaaru sa karne: kiliyaan bu bëgg xool walla jubbanti xibaaram, boroom bitig bi yor karneem lay laaj. Laaj yi nga yónnee ñi def app bi (ci 9), bindal ci kridi.app@gmail.com. Mën nga itam jëm ci CNDP ci Marok walla ci CDP ci Senegaal.</p>
-<h2>17. Xale yi</h2>
+<h2><span class="num">17.</span>Xale yi</h2>
 <p>App bi, jaaykat yu mag lañu ko defal.</p>
-<h2>18. Coppite</h2>
+<h2><span class="num">18.</span>Coppite</h2>
 <p>Bés bi ci kaw xët bii dina soppiku saa su ñu ko soppee. Coppite yu mag yi, dañu leen di yégle ci app bi walla ci xëtu Google Play bi.</p>
 </main>
-<footer>Karnet Kridi · kridi.app@gmail.com</footer>
+<footer><div class="wrap"><span>© 2026 Karnet Kridi</span><span>kridi.app@gmail.com</span></div></footer>
 </body>
 </html>
